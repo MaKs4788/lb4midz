@@ -1,0 +1,13 @@
+imdb-data/
+imdb-results/
+spark-warehouse/
+metastore_db/
+derby.log
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
